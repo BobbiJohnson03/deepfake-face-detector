@@ -1,0 +1,16 @@
+# Core ML
+torch>=2.2.0
+torchvision>=0.17.0
+
+# Web app
+flask>=3.0.0
+
+# Image handling
+pillow>=10.0.0
+
+# For the RTX 5080 (Blackwell / sm_120), you need a CUDA 12.8+ nightly build.
+# Install PyTorch separately using the official selector:
+#   https://pytorch.org/get-started/locally/
+# Example (Windows/Linux, CUDA 12.8 nightly):
+#   pip install --pre torch torchvision \
+#       --index-url https://download.pytorch.org/whl/nightly/cu128
